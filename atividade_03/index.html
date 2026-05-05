@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto IMC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cadastro de Pessoas - IMC</h1>
+
+        <form id="formPessoa">
+
+            <!-- Nome -->
+            <div class="campo">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" placeholder="Digite o nome" required>
+            </div>
+
+            <!-- Sexo -->
+            <div class="campo">
+                <label>Sexo:</label>
+                <div class="sexo-opcoes">
+                    <label>
+                        <input type="radio" name="sexo" value="Masculino">
+                        Masculino
+                    </label>
+
+                    <label>
+                        <input type="radio" name="sexo" value="Feminino">
+                        Feminino
+                    </label>
+                </div>
+            </div>
+
+            <!-- Data de nascimento -->
+            <div class="campo">
+                <label for="dataNascimento">Data de Nascimento:</label>
+                <input type="date" id="dataNascimento" required>
+            </div>
+
+            <!-- Peso -->
+            <div class="campo">
+                <label for="peso">Peso (kg):</label>
+                <input type="number" id="peso" step="0.1" min="1" placeholder="Ex: 70.5" required>
+            </div>
+
+            <!-- Altura -->
+            <div class="campo">
+                <label for="altura">Altura (m):</label>
+                <input type="number" id="altura" step="0.01" min="0.5" placeholder="Ex: 1.75" required>
+            </div>
+
+            <!-- Botão -->
+            <button type="submit">Adicionar Pessoa</button>
+
+        </form>
+
+        <!-- Lista -->
+        <section>
+            <h2>Pessoas Cadastradas</h2>
+            <div id="listaPessoas"></div>
+        </section>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
